@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Edit Post - Blog Application{% endblock %}
+{% block content %}
+<h1>Edit Post</h1>
+<form method="post">
+    <label>Title</label>
+    <input type="text" name="title" value="{{ post['title'] }}" required>
+    <label>Author</label>
+    <input type="text" name="author" value="{{ post['author'] }}" required>
+    <label>Content</label>
+    <textarea name="content" required>{{ post['content'] }}</textarea>
+    <button type="submit">Update Post</button>
+</form>
+{% endblock %}
